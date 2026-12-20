@@ -55,7 +55,7 @@ lib/
 ### Setup
 
 ```bash
-git clone https://github.com/shahabshah3456-bot/Land-snap-app.git
+git clone https://github.com/shahabullah-shah-trimzi/Land-snap-app.git
 cd Land-snap-app
 flutter pub get
 ```
